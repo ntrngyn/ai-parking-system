@@ -1,0 +1,22 @@
+# --- Nền tảng và Xử lý Ảnh ---
+numpy==1.26.4
+opencv-python
+scipy
+pandas
+
+# --- Module Nhận dạng Biển số (ANPR) ---
+ultralytics
+
+# --- Module Xác thực Khuôn mặt (M1/M2 Optimized) ---
+tensorflow-macos==2.15.0
+tensorflow-metal==1.1.0
+tf-keras
+deepface
+
+# --- EasyOCR (phụ thuộc torch) ---
+torch==2.2.0
+torchvision==0.17.0
+easyocr
+
+# --- Giao diện Người dùng (GUI) ---
+PyQt5

@@ -1,0 +1,18 @@
+# Môi trường ảo
+.venv/
+env/
+
+# Cache
+__pycache__/
+*.pyc
+.DS_Store
+
+# File cơ sở dữ liệu (Không nên push lịch sử test cá nhân lên mạng)
+*.db
+*.sqlite3
+
+# Bỏ qua thư mục lưu ảnh check-in/check-out test
+images/checkin/*
+images/checkout/*
+!images/checkin/.gitkeep
+!images/checkout/.gitkeep
